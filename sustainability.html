@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunergy Solar Power</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="sustainability-page">
+    <div class="hero-image">
+      <nav class="navbar">
+        <a href="index.html">
+          <div class="logo">
+            <img
+              src="images/sunergy_logo.png"
+              alt="Sunergy Logo, go back to homepage"
+            />
+          </div>
+        </a>
+
+        <button class="burger" aria-label="Menu">☰</button>
+
+        <ul class="nav-links">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="info.html">Information</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="#">Spare</a></li>
+        </ul>
+      </nav>
+
+      <div class="sunergy-header">
+        <h1>Our Commitment to a Greener Planet</h1>
+      </div>
+    </div>
+    <section class="planet-section">
+      <div class="planet-grid">
+        <div class="planet-item">
+          <img
+            src="images/panel_installation.jpg"
+            alt="Solar panel installation"
+          />
+
+          <div class="planet-text">
+            <h2>
+              We love our planet just as much as you do. That’s why Sunergy
+              produces Earth-friendly technology that generates power in a
+              sustainable way.
+            </h2>
+          </div>
+        </div>
+
+        <div class="planet-item">
+          <img
+            src="images/praising_the_sky.jpg"
+            alt="Person in field praising sky"
+          />
+
+          <div class="planet-text">
+            <h3>
+              Most electricity is currently generated using fossil fuels like
+              coal and oil. Two issues arise from this:
+            </h3>
+
+            <ol>
+              <li>Fossil fuel supplies are limited and running out fast.</li>
+              <li>
+                Using these fossil fuels builds up greenhouse gases in the
+                atmosphere.
+              </li>
+            </ol>
+
+            <h3>Solar power is different</h3>
+
+            <ol>
+              <li>
+                Unlike fossil fuels, solar power relies on a power source that
+                is not going to run out any time soon: the Sun!
+              </li>
+              <li>
+                Using solar power technology does not result in the emission of
+                any greenhouse gases.
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <div class="planet-footer">
+        <p>
+          What’s more, Sunergy’s optimised solar panels are designed and
+          manufactured in a way which ensures the smallest possible impact on
+          the environment.
+        </p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-left">
+          <img src="images/sunergy_logo.png" alt="Sunergy Logo" />
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="info.html">Information</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="#">Spare</a></li>
+        </ul>
+
+        <div class="footer-right">
+          <p><a href="attributions.html">Attributions</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const burger = document.querySelector(".burger");
+      const nav = document.querySelector(".nav-links");
+
+      burger.addEventListener("click", () => {
+        nav.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

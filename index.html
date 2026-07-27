@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+  </head
+
+  <body>
+    <div class="hero-image">
+      <nav class="navbar">
+        <a href="index.html">
+          <div class="logo">
+            <img
+              src="images/sunergy_logo.png"
+              alt="Sunergy Logo, go back to homepage"
+            />
+          </div>
+        </a>
+
+        <button class="burger" aria-label="Menu">☰</button>
+
+        <ul class="nav-links">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="info.html">Information</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="#">Spare</a></li>
+        </ul>
+      </nav>
+
+      <div class="sunergy-header">
+        <h1>Leading the Way to a Solar-Powered Future.</h1>
+      </div>
+    </div>
+
+    <main>
+      <div class="main-container">
+        <div class="summary">
+          <img src="images/sunergy_logo.png" alt="Company Logo"/>
+          <h2>Sunergy Power: The Future</h2>
+          <p>
+            Sunergy Power is leading the shift toward cleaner energy by
+            developing efficient solar technology for homes and businesses.
+            Their systems are designed to produce reliable power while reducing
+            environmental impact. As demand for renewable energy grows, Sunergy
+            Power represents a step toward a more sustainable and future-focused
+            way of generating electricity.
+          </p>
+        </div>
+
+        <section class="about-us-section">
+          <div class="about-container">
+            <div class="home-card">
+              <h2>What we do</h2>
+              <p>
+                We design and deliver solar energy systems that provide clean,
+                renewable electricity for homes and businesses. Our technology
+                focuses on improving energy efficiency while reducing reliance
+                on fossil fuels.
+              </p>
+            </div>
+            <div class="home-card">
+              <h2>Our values</h2>
+              <p>
+                We are guided by sustainability, innovation, and responsibility.
+                We believe in creating solutions that reduce environmental harm
+                while still meeting modern energy needs. Every decision we make
+                is focused on long-term impact, both for people and the planet.
+              </p>
+            </div>
+            <div class="home-card">
+              <h2>Our aim</h2>
+              <p>
+                Our aim is to help build a future where clean energy is the
+                standard, not the exception. We want to make renewable power
+                more affordable, reliable, and widely adopted. By doing this, we
+                hope to support a healthier and more sustainable world for
+                future generations.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="solar-panel-homes">
+          <div class="homes-container">
+            <!-- First Row -->
+            <div class="home-row">
+              <div class="home-image">
+                <img
+                  src="images/modern_solar_panel_home.jpg"
+                  alt="Modern solar-powered house"
+                />
+              </div>
+
+              <div class="home-info">
+                <h3>Modern Design</h3>
+
+                <p>
+                  The solar panels installed on the roof are the main source of
+                  electricity for the house, converting sunlight into usable
+                  energy throughout the day. This electricity is then
+                  distributed around the home to power essential systems such as
+                  lighting, heating, kitchen appliances, and electronic devices.
+                </p>
+
+                <p>
+                  During peak sunlight hours, the panels often generate more
+                  energy than the house immediately needs, allowing excess
+                  electricity to be stored in batteries or redirected back into
+                  the system for later use.
+                </p>
+              </div>
+            </div>
+
+            <div class="home-row reverse">
+              <div class="home-image">
+                <img
+                  src="images/wooden-solar-panel-house.jpg"
+                  alt="Wooden solar-powered house"
+                />
+              </div>
+
+              <div class="home-info">
+                <h3>Sustainable Living</h3>
+
+                <p>
+                  Because the house relies heavily on solar energy, it is
+                  designed to maximise efficiency and minimise waste. Smart
+                  systems help manage how electricity is used, making sure power
+                  from the solar panels is distributed where it is needed most.
+                  This creates a self-sustaining home that is both modern and
+                  environmentally friendly.
+                </p>
+
+                <p>
+                  The system can also adjust energy use automatically depending
+                  on demand throughout the day. For example, it can prioritise
+                  essential appliances when solar production is lower and shift
+                  non-essential tasks like charging devices or running
+                  appliances to times when energy supply is highest.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-left">
+          <img src="images/sunergy_logo.png" alt="Sunergy Logo" />
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="info.html">Information</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+          <li><a href="#">Spare</a></li>
+        </ul>
+
+        <div class="footer-right">
+          <p><a href="attributions.html">Attributions</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const burger = document.querySelector(".burger");
+      const nav = document.querySelector(".nav-links");
+  
+      burger.addEventListener("click", () => {
+        nav.classList.toggle("active");
+      });
+    </script>
+
+  
+  </body>
+</html>

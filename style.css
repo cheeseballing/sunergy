@@ -1,0 +1,575 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+.hero-image {
+  background-image: url("images/solar_panels_hero.png");
+  background-size: cover;
+  width: 100%;
+  min-height: 40vh;
+  background-position: 10% 10%;
+  overflow: hidden;
+  box-shadow: 5px 5px 15px 2px rgba(0, 0, 0, 0.3);
+}
+
+html {
+  font-family: "Open Sans", sans-serif;
+  color: rgb(0, 0, 0);
+  background-color: rgb(253, 248, 243);
+}
+
+h1 {
+  font-size: clamp(20px, 7rem, 9rem);
+  font-optical-sizing: auto;
+  font-weight: 1000;
+  font-variation-settings: "wdth" 100;
+  color: white;
+  margin: 0rem 18rem;
+}
+
+.logo {
+  display: flex;
+}
+
+.logo img {
+  width: 4rem;
+  display: block;
+  padding: 0;
+}
+
+.navbar {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  padding: 1rem 5rem;
+
+  background: linear-gradient(
+    to left,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(0, 0, 0, 0) 90%
+  );
+}
+.nav-links li {
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  padding: 50px;
+}
+
+.burger {
+  display: none;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.sunergy-header {
+  overflow: auto;
+}
+
+.home-card:nth-child(1) {
+  background-color: rgb(10, 114, 194);
+}
+
+.home-card:nth-child(2) {
+  background-color: rgb(3, 119, 59);
+}
+
+.home-card:nth-child(3) {
+  background-color: rgb(192, 78, 17);
+}
+
+/*/ -----------------       HOME PAGE        ---------------/*/
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.burger {
+  display: none;
+}
+
+.nav-links.active {
+  display: flex;
+}
+
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  color: white;
+  gap: 2rem;
+}
+
+.home-card {
+  flex: 1;
+  max-width: 350px;
+  padding: 2rem;
+  margin: 0;
+  gap: 2rem;
+}
+
+.summary p {
+  margin-top: 1rem;
+  font-size: 1rem;
+  padding-bottom: 3rem;
+}
+
+.summary h2 {
+  font-size: clamp(0.9rem, 1.5rem, 2rem);
+}
+
+.summary img {
+  margin-top: 2rem;
+  width: 3rem;
+}
+
+.home-card p {
+  font-size: 1rem;
+}
+
+.home-card h2 {
+  font-size: clamp(5px, 1.2rem, 2rem);
+  padding-bottom: 0.5rem;
+  margin-bottom: 2rem;
+}
+.homes-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 5rem 0;
+}
+
+.homes-container p,
+.homes-container h2 {
+  font-size: 15px;
+  padding: 1rem;
+}
+
+.home-row.reverse {
+  direction: rtl;
+}
+
+.home-row.reverse > * {
+  direction: ltr;
+}
+
+.home-image img {
+  width: 100%;
+  max-width: 365px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.home-row {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.home-row img {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  display: block;
+  margin: 1rem 0.1rem;
+  border-radius: 10px;
+}
+.main-container {
+  width: 90%;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.home-row p {
+  font-size: 1.2rem;
+}
+
+/*/ ------------------         INFO PAGE        -------------------/*/
+
+.info-page {
+  background-color: rgb(253, 248, 243);
+}
+
+.info-page main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  line-height: 1.7;
+}
+
+.process-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.diagram img {
+  width: 100%;
+  max-width: 1000px;
+  align-items: center;
+}
+
+.benefits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+/*/ ----------------      SUSTAINABILITY PAGE        --------------- /*/
+.planet-section {
+  background: rgb(253, 248, 243);
+  padding: 40px 20px;
+}
+
+.planet-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.planet-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.planet-images img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+.planet-text h2 {
+  font-size: 2.2rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.planet-text p {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.planet-text ol {
+  margin-left: 20px;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.planet-text h3 {
+  margin-top: 20px;
+  font-size: 1.5rem;
+}
+
+.planet-footer {
+  max-width: 1200px;
+  margin: 30px auto 0;
+}
+
+.planet-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.planet-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.planet-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.site-footer {
+  background: rgb(210, 210, 210);
+  padding: 2rem 3rem;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-left img {
+  width: 70px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+}
+
+.footer-right p {
+  font-weight: 600;
+  color: black;
+}
+
+/*/ Attributes /*/
+.attribution-list {
+  margin-top: 2rem;
+  padding-left: 1.5rem;
+}
+
+.attribution-list li {
+  margin: 1rem;
+}
+
+.attribution-list h2 {
+  padding-bottom: 1rem;
+}
+
+.attribution-list a {
+  color: rgb(10, 114, 194);
+}
+
+/*/ ----------------           MEDIA QUERIES         --------------- /*/
+
+@media (max-width: 1515px) {
+  h1 {
+    font-size: clamp(2rem, 5rem, 6rem);
+    margin: 2rem 5rem;
+  }
+}
+
+/*/ Media Query for Mobile /*/
+@media (max-width: 768px) {
+  .burger {
+    display: block;
+  }
+  main {
+    padding: 1rem;
+  }
+  .navbar li {
+    font-size: 10px;
+  }
+
+  .navbar {
+    padding: 0 1rem;
+  }
+
+  .logo img {
+    width: 2.5rem;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 120px;
+    background: rgba(37, 37, 0, 0.95);
+    padding: 1rem;
+    gap: 1rem;
+    z-index: 999;
+  }
+
+  .nav-links a {
+    font-size: 0.8rem;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 2rem, 20px);
+    margin: 2.5rem 1rem 2rem 2rem;
+  }
+
+  .about-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .home-card {
+    font-size: 0.5rem;
+  }
+
+  .home-row,
+  .home-row.reverse {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: unset !important;
+    gap: 1rem;
+  }
+
+  .home-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .home-info {
+    width: 100%;
+  }
+
+  .hero-image {
+    min-height: 50px;
+    background-size: cover;
+    background-position: 20% 73%;
+  }
+
+  .summary p {
+    font-size: 0.9rem;
+  }
+
+  /*/ -------------       Info Page Mobile View      ------------ /*/
+
+  .info-page main {
+    padding: 2rem;
+    gap: 1rem;
+  }
+
+  .process-intro img,
+  .benefits img,
+  .diagram img {
+    width: 100%;
+    display: block;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+
+  p,
+  li {
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+  }
+
+  .process-intro,
+  .benefits {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  img {
+    margin: 0;
+  }
+
+  /*/ -------------       Sustainability Page Mobile View       ------------ /*/
+
+  .sustainability-page main {
+    padding: 4rem;
+  }
+
+  .planet-item {
+    grid-template-columns: 1fr;
+  }
+
+  .planet-item img {
+    width: 100%;
+  }
+
+  .planet-text {
+    padding: 0 10px;
+  }
+
+  .planet-images {
+    gap: 15px;
+  }
+
+  .planet-images img {
+    border-radius: 8px;
+  }
+
+  .planet-text h2 {
+    font-size: 1.4rem;
+    line-height: 1.4;
+  }
+
+  .planet-text p {
+    font-size: 0.95rem;
+  }
+
+  .planet-text ol {
+    margin-left: 18px;
+    font-size: 0.95rem;
+  }
+
+  .planet-text h3 {
+    font-size: 1.05rem;
+  }
+
+  .planet-footer {
+    margin-top: 20px;
+    font-size: 0.95rem;
+  }
+
+  /*---------------        FOOTER QUERY         --------------*/
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .footer-left img {
+    width: 60px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-right {
+    margin-top: 0.5rem;
+  }
+
+  .footer-right p {
+    font-weight: bolder;
+  }
+}
